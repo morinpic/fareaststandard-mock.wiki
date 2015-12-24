@@ -3,3 +3,5 @@
 - [チームでのウェブ制作に、「Vagrant」と「VirtualBox」でMacにWordPress制作用の仮想環境を構築する](http://gakublog.com/archives/966)
 
 - [[WordPress] WordPress 用の Vagrant 環境 VCCW を利用する](http://www.d-wood.com/blog/2014/08/27_6674.html)
+
+- [【使ってみよう（・∀・）】WordPressのローカル環境 Vagrant & VCCW 【入門者必見！】](http://wp-e.org/2015/10/19/6230/)
