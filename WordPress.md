@@ -9,5 +9,8 @@
 ## プラグイン
 - [http://whitehatseo.jp/21-plug-in-to-put-when-wp-is-installed/](http://whitehatseo.jp/21-plug-in-to-put-when-wp-is-installed/)
 
+### WordPressをAPI化
+- [ECオーナー必見！WP-APIでWordPressのデータを外部サイトに表示する方法](http://www.aiship.jp/knowhow/archives/22003)
+
 ## Email設定
 http://itkhoshi.com/blog/archives/7565
