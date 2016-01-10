@@ -8,3 +8,6 @@
 
 ## プラグイン
 - [http://whitehatseo.jp/21-plug-in-to-put-when-wp-is-installed/](http://whitehatseo.jp/21-plug-in-to-put-when-wp-is-installed/)
+
+## Email設定
+http://itkhoshi.com/blog/archives/7565
