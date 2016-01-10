@@ -5,3 +5,6 @@
 - [[WordPress] WordPress 用の Vagrant 環境 VCCW を利用する](http://www.d-wood.com/blog/2014/08/27_6674.html)
 
 - [【使ってみよう（・∀・）】WordPressのローカル環境 Vagrant & VCCW 【入門者必見！】](http://wp-e.org/2015/10/19/6230/)
+
+## プラグイン
+- [http://whitehatseo.jp/21-plug-in-to-put-when-wp-is-installed/](http://whitehatseo.jp/21-plug-in-to-put-when-wp-is-installed/)
